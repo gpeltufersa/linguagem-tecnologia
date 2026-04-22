@@ -1,0 +1,15 @@
+---
+title: "Linguagem e Tecnologia"
+---
+
+## Apresentação
+
+Esta página reúne os materiais da disciplina **Linguagem e Tecnologia**.
+
+## Organização da disciplina
+
+As aulas serão disponibilizadas em formato de roteiro online, com objetivos, conteúdo, exemplos, atividades e referências.
+
+## Acesso às aulas
+
+- [Aula 1](aulas/aula01.qmd)

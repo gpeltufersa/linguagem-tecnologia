@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Linguagem e Tecnologia"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: aulas/aula01.qmd
+        text: Aula 1
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    number-sections: true
+    
+    
+# quarto render
+# 
+
+# git add .
+# git commit -m "Configura estrutura inicial do site da disciplina"
+# git push
