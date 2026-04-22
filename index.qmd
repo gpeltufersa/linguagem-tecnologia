@@ -4,12 +4,14 @@ title: "Linguagem e Tecnologia"
 
 ## Apresentação
 
-Esta página reúne os materiais da disciplina **Linguagem e Tecnologia**.
+Esta página reúne as atividades da disciplina Linguagem e Tecnologia vinculadas aos conteúdos trabalhados em aula. O espaço foi organizado para servir como ambiente de apoio ao estudo, à sistematização dos tópicos discutidos e ao desenvolvimento das propostas avaliativas e formativas do componente.
 
-## Organização da disciplina
+Aqui, serão disponibilizadas atividades relacionadas aos temas abordados ao longo da disciplina, de modo a favorecer a retomada dos conceitos, a aplicação analítica dos conteúdos e o aprofundamento das discussões realizadas em sala. A proposta é que este ambiente funcione como um complemento às aulas, oferecendo aos estudantes um ponto de acesso contínuo às tarefas e orientações de trabalho.
 
-As aulas serão disponibilizadas em formato de roteiro online, com objetivos, conteúdo, exemplos, atividades e referências.
+## Ementa
 
-## Acesso às aulas
+Estudo histórico das relações entre tecnologia, linguagem e sociedade, com ênfase em suas implicações para os usos da língua e para a produção de sentidos em diferentes contextos sociocomunicativos. Análise das especificidades da interação e do funcionamento da linguagem em interfaces hipermidiáticas e em ambientes de comunicação mediada por computador. Discussão de conceitos centrais, como hipertexto, gêneros discursivos digitais, redes sociais da internet, multimodalidade, circulação de discursos em plataformas e práticas de linguagem em contextos digitais.
 
-- [Aula 1](aulas/aula01.qmd)
+## Acesso às atividades
+
+- [Atividade 1](aulas/atividade01.qmd)

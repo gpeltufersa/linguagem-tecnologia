@@ -8,8 +8,8 @@ website:
     left:
       - href: index.qmd
         text: Início
-      - href: aulas/aula01.qmd
-        text: Aula 1
+      - href: aulas/atividade01.qmd
+        text: Atividade 1
 
 format:
   html:
@@ -20,8 +20,8 @@ format:
     
     
 # quarto render
-# 
+# quarto preview docs
 
 # git add .
-# git commit -m "Configura estrutura inicial do site da disciplina"
+# git commit -m "Atualiza do site da disciplina"
 # git push

@@ -1,0 +1,122 @@
+---
+title: "Atividade 1 – Produção textual argumentativa"
+---
+
+Elabore um texto dissertativo-argumentativo, com no mínimo 20 linhas, sobre o seguinte tema:
+
+“Os desafios e as possibilidades do ensino de língua portuguesa na era dos multiletramentos e das mídias digitais.”
+
+Orientações para a produção
+
+* Apresente uma tese clara logo na introdução.
+* Desenvolva pelo menos dois argumentos consistentes, articulados com exemplos e/ou referências teóricas.
+* Discuta o papel da escola, do professor e das práticas pedagógicas nesse contexto.
+* Utilize, de forma pertinente, conceitos como letramento, multiletramentos, multimodalidade, hipertexto e cultura digital.
+* Finalize com uma conclusão que retome a tese e proponha encaminhamentos.
+* Empregue linguagem formal, com coesão e coerência.
+
+Objetivo da atividade
+
+Esta atividade tem como objetivo promover a reflexão crítica sobre os impactos das transformações tecnológicas nas práticas de ensino de língua portuguesa, considerando os novos modos de leitura, escrita e produção de sentidos em contextos digitais.
+
+Critérios gerais de avaliação
+
+Serão considerados:
+
+* adequação ao tema proposto;
+* clareza e consistência da tese;
+* qualidade da argumentação;
+* articulação entre conceitos e exemplos;
+* organização composicional do texto;
+* uso adequado da norma padrão da língua escrita.
+
+---
+
+
+```{=html}
+<div style="border: 1px solid #d9d9d9; padding: 20px; border-radius: 10px; background: #fcfcfc; max-width: 900px;">
+  <h3 style="margin-top: 0;">Submissão da Atividade 1</h3>
+
+  <p><strong>Tema:</strong> <em>Os desafios e as possibilidades do ensino de língua portuguesa na era dos multiletramentos e das mídias digitais.</em></p>
+
+  <p>Preencha os campos abaixo e envie sua produção textual.</p>
+
+  <form id="atividade1-form">
+    
+    <p>
+      <label for="nome"><strong>Nome completo</strong></label><br>
+      <input type="text" id="nome" name="nome" required
+             style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+    </p>
+
+    <p>
+      <label for="email"><strong>E-mail</strong></label><br>
+      <input type="email" id="email" name="email" required
+             style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+    </p>
+
+    <p>
+      <label for="atividade"><strong>Atividade</strong></label><br>
+      <input type="text" id="atividade" name="atividade"
+             value="ATV01 - Produção textual argumentativa"
+             readonly
+             style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; background: #f3f3f3;">
+    </p>
+
+    <p>
+      <label for="resposta"><strong>Resposta</strong></label><br>
+      <textarea id="resposta" name="resposta" rows="18" required
+                placeholder="Digite aqui sua resposta..."
+                style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;"></textarea>
+    </p>
+
+    <p style="margin-bottom: 0;">
+      <button type="submit"
+              style="background: #2c3e50; color: white; border: none; padding: 12px 20px; border-radius: 6px; cursor: pointer;">
+        Enviar resposta
+      </button>
+    </p>
+
+    <p id="mensagem-envio" style="margin-top: 15px; font-weight: bold;"></p>
+  </form>
+</div>
+
+<script>
+document.getElementById("atividade1-form").addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const mensagem = document.getElementById("mensagem-envio");
+  mensagem.textContent = "Enviando...";
+
+  const dados = {
+    nome: document.getElementById("nome").value,
+    email: document.getElementById("email").value,
+    atividade: document.getElementById("atividade").value,
+    resposta: document.getElementById("resposta").value
+  };
+
+  try {
+    const resposta = await fetch("https://script.google.com/macros/s/AKfycbyNH0fQb37dzfUs1WGNba6_GomSlQeRNFXeMLA7mD-cQaZEsme264dwC_4S97wv2SVBrg/exec", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(dados)
+    });
+
+    const resultado = await resposta.json();
+
+    if (resultado.status === "success") {
+      mensagem.textContent = "Resposta enviada com sucesso.";
+      document.getElementById("atividade1-form").reset();
+      document.getElementById("atividade").value = "ATV01 - Produção textual argumentativa";
+    } else {
+      mensagem.textContent = "Erro ao enviar: " + resultado.message;
+    }
+  } catch (erro) {
+    mensagem.textContent = "Erro ao enviar o formulário.";
+  }
+});
+</script>
+```
+
