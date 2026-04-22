@@ -41,7 +41,7 @@ Serão considerados:
 
   <p>Preencha os campos abaixo e envie sua produção textual.</p>
 
-  <form id="atividade1-form">
+  <form action="https://script.google.com/macros/s/AKfycbyNH0fQb37dzfUs1WGNba6_GomSlQeRNFXeMLA7mD-cQaZEsme264dwC_4S97wv2SVBrg/exec" method="post" target="_blank">
     
     <p>
       <label for="nome"><strong>Nome completo</strong></label><br>
@@ -76,47 +76,7 @@ Serão considerados:
         Enviar resposta
       </button>
     </p>
-
-    <p id="mensagem-envio" style="margin-top: 15px; font-weight: bold;"></p>
   </form>
 </div>
-
-<script>
-document.getElementById("atividade1-form").addEventListener("submit", async function(event) {
-  event.preventDefault();
-
-  const mensagem = document.getElementById("mensagem-envio");
-  mensagem.textContent = "Enviando...";
-
-  const dados = {
-    nome: document.getElementById("nome").value,
-    email: document.getElementById("email").value,
-    atividade: document.getElementById("atividade").value,
-    resposta: document.getElementById("resposta").value
-  };
-
-  try {
-    const resposta = await fetch("https://script.google.com/macros/s/AKfycbyNH0fQb37dzfUs1WGNba6_GomSlQeRNFXeMLA7mD-cQaZEsme264dwC_4S97wv2SVBrg/exec", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify(dados)
-    });
-
-    const resultado = await resposta.json();
-
-    if (resultado.status === "success") {
-      mensagem.textContent = "Resposta enviada com sucesso.";
-      document.getElementById("atividade1-form").reset();
-      document.getElementById("atividade").value = "ATV01 - Produção textual argumentativa";
-    } else {
-      mensagem.textContent = "Erro ao enviar: " + resultado.message;
-    }
-  } catch (erro) {
-    mensagem.textContent = "Erro ao enviar o formulário.";
-  }
-});
-</script>
 ```
 
